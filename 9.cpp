@@ -232,13 +232,13 @@ public:
     void demonstrateEncapsulation() {
         cout << "\n=== Encapsulation Demonstration ===" << endl;
         cout << "Attempting to access private members directly:" << endl;
-        cout << "❌ balance = 1000000;  // This would be illegal - compilation error!" << endl;
-        cout << "❌ accountNumber = \"FAKE123\";  // This would be illegal - compilation error!" << endl;
+        cout << "balance = 1000000;  // This would be illegal - compilation error!" << endl;
+        cout << "accountNumber = \"FAKE123\";  // This would be illegal - compilation error!" << endl;
         
         cout << "\nProper way to access/modify data:" << endl;
-        cout << "✅ getBalance() returns: $" << getBalance() << endl;
-        cout << "✅ deposit(1000) - goes through validation" << endl;
-        cout << "✅ withdraw(500) - goes through validation" << endl;
+        cout << "getBalance() returns: $" << getBalance() << endl;
+        cout << "deposit(1000) - goes through validation" << endl;
+        cout << "withdraw(500) - goes through validation" << endl;
     }
 };
 
