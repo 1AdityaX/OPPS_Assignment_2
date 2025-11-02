@@ -3,7 +3,6 @@
 
 using namespace std;
 
-// Abstract base class Shape
 class Shape {
 protected:
     string name;
