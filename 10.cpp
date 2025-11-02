@@ -395,9 +395,9 @@ int main() {
     manager.displayAllShapes();
     
     cout << "\n--- Demonstrating Abstract Class Limitations ---" << endl;
-    cout << "❌ Shape abstractShape(\"Abstract\", \"Black\");  // This would cause compilation error!" << endl;
-    cout << "❌ Cannot instantiate abstract classes directly" << endl;
-    cout << "✅ Must create concrete derived classes that implement all pure virtual functions" << endl;
+    cout << "Shape abstractShape(\"Abstract\", \"Black\");  // This would cause compilation error!" << endl;
+    cout << "Cannot instantiate abstract classes directly" << endl;
+    cout << "Must create concrete derived classes that implement all pure virtual functions" << endl;
     
     cout << "\n=== Explanation ===" << endl;
     cout << "Abstract classes are useful in large-scale software design because:" << endl;
@@ -421,6 +421,5 @@ int main() {
     cout << "- Game engines (Entity base class with update() pure virtual)" << endl;
     cout << "- Database drivers (Connection base class with connect() pure virtual)" << endl;
     cout << "- Plugin systems (Plugin base class with execute() pure virtual)" << endl;
-    
     return 0;
 }
